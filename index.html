@@ -332,45 +332,6 @@
     .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 8px; }
     .card p { color: var(--text-muted); font-size: 0.94rem; }
 
-    /* Section Accompagnement (Style Photo Humaine) */
-    .advisor-card {
-      background: var(--surface);
-      border: 1px solid var(--primary-border);
-      border-radius: var(--radius-lg);
-      padding: 28px;
-      box-shadow: var(--shadow-md);
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .advisor-photo-wrap {
-      border-radius: 16px;
-      overflow: hidden;
-      background: linear-gradient(135deg, #eff6ff, #dbeafe);
-      border: 1px solid var(--primary-border);
-      aspect-ratio: 16 / 10;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      text-align: center;
-    }
-    .advisor-photo-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .advisor-caption {
-      text-align: center;
-      margin-top: 10px;
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
     /* Avant / Après */
     .compare-card {
       border-radius: var(--radius-lg);
@@ -887,31 +848,43 @@
     </div>
   </section>
 
-  <!-- ACCOMPAGNEMENT TERRAIN (IMAGE HUMAINE) -->
+  <!-- ACCOMPAGNEMENT TERRAIN (DEUX ÉCOLES : FR / FRANCO-ARABE) -->
   <section class="section section-alt">
     <div class="container">
-      <div class="advisor-card">
-        <div>
-          <div class="advisor-photo-wrap">
-            <!-- Remplace src="accompagnement.jpg" par le nom de ta vraie photo ajoutée sur GitHub -->
-            <img src="accompagnement.jpg" alt="Une conseillère Scolaris accompagnant un directeur d'établissement dans son bureau" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div style="display:none; flex-direction:column; align-items:center; justify-content:center; padding:24px; color:var(--primary-deep);">
-              <svg width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" style="margin-bottom:10px; color:var(--primary);"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <strong>Photo d'accompagnement terrain</strong>
-              <span style="font-size:0.84rem; color:var(--text-muted); max-width:300px; margin-top:4px;">Ajoute une image nommée <code>accompagnement.jpg</code> dans ton dépôt GitHub pour l'afficher ici.</span>
-            </div>
+      <div class="section-header">
+        <div class="badge">Accompagnement terrain unique</div>
+        <h2>Scolaris s'adapte à toutes les réalités d'Afrique de l'Ouest</h2>
+        <p>Que votre établissement soit 100% en français ou franco-arabe bilingue, nos équipes vous accompagnent directement sur place et à distance.</p>
+      </div>
+
+      <div class="grid-2" style="margin-top: 30px;">
+        <!-- ÉCOLE FRANÇAISE -->
+        <div class="card" style="padding: 22px; border: 1px solid var(--primary-border); display: flex; flex-direction: column; gap: 16px;">
+          <div style="border-radius: 12px; overflow: hidden; aspect-ratio: 16/9; background: #e0f2fe; border: 1px solid #bae6fd;">
+            <img src="ecole-francaise.jpg" alt="Accompagnement Scolaris école classique" style="width: 100%; height: 100%; object-fit: cover;" />
           </div>
-          <div class="advisor-caption">Un conseiller Scolaris à vos côtés — pas seulement un logiciel.</div>
+          <div>
+            <div class="badge" style="background: var(--primary-light); color: var(--primary-dark); margin-bottom: 8px;">Écoles d'enseignement général (FR)</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Gestion fluide des cycles classiques</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">Accompagnement du secrétariat et de la direction pour l'encaissement de la scolarité, reçus sur mini-imprimante, relances WhatsApp et arrêtés de caisse transparents.</p>
+          </div>
         </div>
 
-        <div>
-          <div class="badge">Accompagnement humain</div>
-          <h2 style="font-size:1.9rem; font-weight:800; line-height:1.2; margin-bottom:14px;">Vous n'êtes jamais seul face au logiciel</h2>
-          <p style="color:var(--text-muted); margin-bottom:20px;">
-            Nous aidons directement le fondateur, le directeur et le secrétaire à configurer l'école, importer les listes d'élèves et imprimer les premiers reçus thermiques sans stress.
-          </p>
-          <a href="https://wa.me/2250171652620?text=Bonjour%20Scolaris%2C%20je%20souhaite%20un%20accompagnement%20pour%20mon%20%C3%A9tablissement." target="_blank" rel="noopener" class="btn btn-primary">Demander un accompagnement</a>
+        <!-- ÉCOLE FRANCO-ARABE -->
+        <div class="card" style="padding: 22px; border: 1px solid var(--primary-border); display: flex; flex-direction: column; gap: 16px;">
+          <div style="border-radius: 12px; overflow: hidden; aspect-ratio: 16/9; background: #e0f2fe; border: 1px solid #bae6fd;">
+            <img src="ecole-arabe.jpg" alt="Accompagnement Scolaris école franco-arabe bilingue" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div>
+            <div class="badge" style="background: #fef3c7; color: #92400e; border-color: #fde68a; margin-bottom: 8px;">Écoles Franco-Arabes &amp; Confessionnelles</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Mode Bilingue complet &amp; chiffres (123 / ١٢٣)</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">Idéal pour les fondateurs et directeurs d'écoles franco-arabes. Écrans et reçus adaptés, gestion du personnel, des cours et du bilinguisme sans confusion.</p>
+          </div>
         </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 36px;">
+        <a href="https://wa.me/2250171652620?text=Bonjour%20Scolaris%2C%20je%20souhaite%20un%20accompagnement%20pour%20mon%20%C3%A9tablissement." target="_blank" rel="noopener" class="btn btn-primary btn-lg">Demander un accompagnement pour mon école</a>
       </div>
     </div>
   </section>
@@ -979,9 +952,6 @@
           </ul>
         </div>
       </div>
-    </div>
-  </section>
-
   <!-- 3 ÉTAPES -->
   <section class="section">
     <div class="container">
